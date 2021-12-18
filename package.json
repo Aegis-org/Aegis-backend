@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "auto": "nodemon",
-    "dev": "nodemon index.js",
+    "dev": "node init && nodemon index.js",
     "database": "mongod"
   },
   "repository": {
